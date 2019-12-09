@@ -13,7 +13,7 @@ After some googling, I understood that the solution is to insert an [ethernet st
 As always, it is a shame to put a project on hold because of a missing tool.
 Hence, I decided to take a look at my local DIY store. Good news: in the domestic Ethernet cabling department, they offer a [RJ45 female / female adapter](https://www.amazon.fr/Ogquaton-Connecteur-coupleur-g%C3%A9n%C3%A9rique-Pratique/dp/B07M9VD7PB/ref=sr_1_1?keywords=raccord+rj45+femelle+femelle&qid=1575913335&sr=8-1). The regular role of such device is to connect two cables together to get one longer. This thing costs less than 3 euros, I buy it.
 
-## Fabrication
+## Interconnection
 
 In order to hack my adapter and transform it into a tap, I first opened it in two identical parts and cut the interconnexion wires. I also identified the colors of said wires. Caution: the colors doesn't match [the standard](https://www.comms-express.com/infozone/article/t568a-and-t568b/).
 
