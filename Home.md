@@ -1,4 +1,4 @@
-# yet another low-cost Ethernet TAP ...
+# Yet another low-cost Ethernet TAP ...
 
 ## Motivation
 
@@ -6,7 +6,9 @@ For the first time I did put my hands in an ethernet-based project. It is made o
 
 I then realised that a switch is not a hub: when I connect my laptop running Wireshark to a free slot of the switch, it just receive nothing !
 
-After some googling, I understood that the solution is to insert an [ethernet tap](https://www.amazon.com/s?k=Network+Tap&ref=nb_sb_noss_2) in the link to analyse.  
+After some googling, I understood that the solution is to insert an [ethernet stub](https://www.amazon.com/s?k=Network+Tap&ref=nb_sb_noss_2), a.k.a. network tap, in the link to analyse. I decided to take a look at my local DIY store. Good news: in the domestic Ethernet cabling department, they offer a [RJ45 female / female adapter](https://www.amazon.fr/Ogquaton-Connecteur-coupleur-g%C3%A9n%C3%A9rique-Pratique/dp/B07M9VD7PB/ref=sr_1_1?keywords=raccord+rj45+femelle+femelle&qid=1575913335&sr=8-1) to connect two cables and get one longer. This thing costs less than 3 euros, I buy it.
+
+As always, it is a shame to put a project on hold because of a missing tool. I then had a look 
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/ethernetSpy.png" width="600">
 
