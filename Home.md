@@ -7,7 +7,7 @@ For the first time I did put my hands in an ethernet-based project. It is made o
 
 My first idea for tuning up this system was to spy its network with Wireshark.
 
-I then realized that a switch is not a hub: when I connect my laptop running Wireshark to a free slot of the switch, it just receives nothing!
+I then realized that a switch is not a hub: when I connect my laptop running [Wireshark](https://www.wireshark.org/) to a free slot of the switch, it just receives nothing!
 
 After some googling, I understood that the solution is to insert an [ethernet stub](https://www.amazon.com/s?k=Network+Tap&ref=nb_sb_noss_2), a.k.a. network tap, in the link to analyze.
 As always, it is a shame to put a project on hold because of a missing tool.
