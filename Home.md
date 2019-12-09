@@ -25,23 +25,23 @@ The following diagram summarises how to wire the tap. The colors of the RJ45/RJ4
 
 ## Step by step construction
 
-*** Cut and strip the wires:
+### Cut and strip the wires:
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/1-Cut%20and%20Strip.jpg" width="600">
 
-*** Reconnect the twisted pairs and isolate the solder joins with heat shrink tubes:
+### Reconnect the twisted pairs and isolate the solder joins with heat shrink tubes:
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/2-Reconnecting.jpg" width="600">
 
-*** Solder the tap wires
+### Solder the tap wires
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/3-Soldering%20the%20Stub.jpg" width="600">
 
-*** Protect the overall cable with bigger heat shrink tubes
+### Protect the overall cable with bigger heat shrink tubes
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/4-Heat%20Shrink%20Tubing.jpg" width="600">
 
-*** Some markings to help the tool operation:
+### Some markings to help the tool operation:
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/5-Flow%20Out%20side.jpg" width="600">
 
