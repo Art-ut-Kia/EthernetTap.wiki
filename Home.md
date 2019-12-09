@@ -41,10 +41,10 @@ The following diagram summarizes how to wire the tap. The colors of the RJ45/RJ4
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/4-Heat%20Shrink%20Tubing.jpg" width="600">
 
-### Gather the adapter and the cable with tape and add some markings to help the tool operation:
+### Gather the adapter and the cable with tape and add some markings to help the tool utilization:
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/5-Flow%20Out%20side.jpg" width="600">
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/6-Flow%20In%20side.jpg" width="600">
 
-Note: I found smart to indicate TX (resp. RX) on the tap port from (resp. to) which the data flows. Moreover, I did orient the tap in a mnemonic way (i.e. the TX port "goes away" from the cable end). Unfortunately, there is obviously an auto-negotiation of who is the RX and the TX pair. As a result, I get random result at each power on!!!
+Note: I found smart to indicate TX (resp. RX) on the tap port from (resp. to) which the data flows. Moreover, I did orient the tap in a mnemonic way (i.e. the TX port "goes away" from the cable end from which the data is TX'd). Unfortunately, there is obviously an auto-negotiation of who is the RX and the TX pair. As a result, I get random result at each power on!!!
