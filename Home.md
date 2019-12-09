@@ -2,7 +2,9 @@
 
 ## Motivation
 
-For the first time I did put my hands in an ethernet-based project. It is made of 5 nucleo boards connected together via an ethernet switch. My first idea for setting up this system was to spy its network with Wireshark.
+For the first time I did put my hands in an ethernet-based project. It is made of 5 nucleo boards connected together via an ethernet switch:
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/Cablage%20ethernet.jpg" width="600">
+My first idea for setting up this system was to spy its network with Wireshark.
 
 I then realised that a switch is not a hub: when I connect my laptop running Wireshark to a free slot of the switch, it just receive nothing !
 
