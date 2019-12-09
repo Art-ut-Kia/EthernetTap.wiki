@@ -41,7 +41,7 @@ The following diagram summarises how to wire the tap. The colors of the RJ45/RJ4
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/4-Heat%20Shrink%20Tubing.jpg" width="600">
 
-### Some markings to help the tool operation:
+### Gather the adapter and the cable with tape and add some markings to help the tool operation:
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/5-Flow%20Out%20side.jpg" width="600">
 
