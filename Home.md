@@ -1,4 +1,4 @@
-Welcome to the EthernetTap wiki!
+Welcome to the low-cost Ethernet TAP wiki !
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/ethernetSpy.png" width="600">
 
