@@ -7,11 +7,11 @@ For the first time I did put my hands in an ethernet-based project. It is made o
 
 My first idea for setting up this system was to spy its network with Wireshark.
 
-I then realised that a switch is not a hub: when I connect my laptop running Wireshark to a free slot of the switch, it just receive nothing !
+I then realized that a switch is not a hub: when I connect my laptop running Wireshark to a free slot of the switch, it just receives nothing!
 
-After some googling, I understood that the solution is to insert an [ethernet stub](https://www.amazon.com/s?k=Network+Tap&ref=nb_sb_noss_2), a.k.a. network tap, in the link to analyse.
+After some googling, I understood that the solution is to insert an [ethernet stub](https://www.amazon.com/s?k=Network+Tap&ref=nb_sb_noss_2), a.k.a. network tap, in the link to analyze.
 As always, it is a shame to put a project on hold because of a missing tool.
-Hence I decided to take a look at my local DIY store. Good news: in the domestic Ethernet cabling department, they offer a [RJ45 female / female adapter](https://www.amazon.fr/Ogquaton-Connecteur-coupleur-g%C3%A9n%C3%A9rique-Pratique/dp/B07M9VD7PB/ref=sr_1_1?keywords=raccord+rj45+femelle+femelle&qid=1575913335&sr=8-1). The regular role of such device is to connect two cables together to get one longer. This thing costs less than 3 euros, I buy it.
+Hence, I decided to take a look at my local DIY store. Good news: in the domestic Ethernet cabling department, they offer a [RJ45 female / female adapter](https://www.amazon.fr/Ogquaton-Connecteur-coupleur-g%C3%A9n%C3%A9rique-Pratique/dp/B07M9VD7PB/ref=sr_1_1?keywords=raccord+rj45+femelle+femelle&qid=1575913335&sr=8-1). The regular role of such device is to connect two cables together to get one longer. This thing costs less than 3 euros, I buy it.
 
 ## Fabrication
 
@@ -19,7 +19,7 @@ In order to hack my adapter and transform it into a tap, I first opened it in tw
 
 I will also have to rip an ethernet cable for installing the stub on it.
 
-The following diagram summarises how to wire the tap. The colors of the RJ45/RJ45 adapter wires (black/yellow) are those of mine. They probably may differ on other brands.
+The following diagram summarizes how to wire the tap. The colors of the RJ45/RJ45 adapter wires (black/yellow) are those of mine. They probably may differ on other brands.
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/ethernetSpy.png" width="600">
 
@@ -47,4 +47,4 @@ The following diagram summarises how to wire the tap. The colors of the RJ45/RJ4
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/6-Flow%20In%20side.jpg" width="600">
 
-Nota: I found smart to indicate TX (resp. RX) on the tap port from (resp. to) wich the data flows. Moreover, I did orient the tap in a mnemonic way (i.e. the TX port "goes away" from the cable end). Unfortunately there is obviously an auto-negociation of who is the RX and the TX pair. As a result, I get random result at each power on !!!
+Note: I found smart to indicate TX (resp. RX) on the tap port from (resp. to) which the data flows. Moreover, I did orient the tap in a mnemonic way (i.e. the TX port "goes away" from the cable end). Unfortunately, there is obviously an auto-negotiation of who is the RX and the TX pair. As a result, I get random result at each power on!!!
