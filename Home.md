@@ -46,3 +46,5 @@ The following diagram summarises how to wire the tap. The colors of the RJ45/RJ4
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/5-Flow%20Out%20side.jpg" width="600">
 
 <img src="https://raw.githubusercontent.com/Art-ut-Kia/EthernetTap/master/WikiIllustrations/6-Flow%20In%20side.jpg" width="600">
+
+Nota: I found smart to indicate TX (resp. RX) on the tap port from (resp. to) wich the data flows. Moreover, I did orient the tap in a mnemonic way (i.e. the TX port "goes away" from the cable end). Unfortunately there is obviously an auto-negociation of who is the RX and the TX pair. As a result, I get random result at each power on !!!
